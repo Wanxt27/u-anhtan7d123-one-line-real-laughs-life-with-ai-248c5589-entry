@@ -1,9 +1,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// Draft: a morning-routine scene with a self-deprecating turn.
+// Sharpened: the optimized routine collapses into one embarrassingly
+// specific first step, and "historical data" lands the recognition punch.
 const line =
-  "My assistant helped me streamline my morning routine to eleven minutes, but then it added a step for finding my pants because it knows me.";
+  "My assistant streamlined my morning to 11 minutes, then made 'find pants' step one—clearly it has reviewed the historical data.";
 
 const characters = [...line].length;
 if (characters < 1 || characters > 140) {
